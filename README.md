@@ -20,8 +20,9 @@ Free · Apple silicon · macOS 14.4 or later
 
 </div>
 
-Plug a Dell monitor into a MacBook, and the brightness and volume keys do nothing for it. You are left
-with the buttons on the monitor. DellBar makes the keys work and adds sliders to the menu bar.
+Can't change the brightness or volume of an external Dell monitor from your Mac? Plug a monitor such as the
+Dell S2725HSM into a MacBook, and the brightness and volume keys do nothing for it. You are left with the
+buttons on the monitor. DellBar is a free menu bar app that makes the keys work and adds sliders.
 
 - **Your keyboard keys work.** Volume and mute control the monitor while sound plays through it. Brightness
   controls the screen your pointer is on.
