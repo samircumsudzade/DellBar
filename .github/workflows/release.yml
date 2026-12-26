@@ -21,6 +21,8 @@ jobs:
           persist-credentials: false
       - name: Check that the tag matches VERSION
         run: test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+      - name: Check that the README downloads this version
+        run: test "$(grep -c "/$GITHUB_REF_NAME/DellBar-$(cat VERSION).dmg" README.md)" -eq 2
       - name: Test
         run: scripts/test.sh
       - name: Build the DMG

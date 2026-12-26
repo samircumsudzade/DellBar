@@ -12,7 +12,9 @@ Built by **samjum**
 [![Latest release](https://img.shields.io/github/v/release/samircumsudzade/DellBar)](https://github.com/samircumsudzade/DellBar/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-[**Download for Mac**](https://github.com/samircumsudzade/DellBar/releases/latest)
+<a href="https://github.com/samircumsudzade/DellBar/releases/download/v1.4.0/DellBar-1.4.0.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-0a84ff?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="Download for Mac"></a>
+
+Free · Apple silicon · macOS 14.4 or later
 
 <a href="https://buymeacoffee.com/samjum"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="48" alt="Buy me a coffee"></a>
 
@@ -32,24 +34,29 @@ with the buttons on the monitor. DellBar makes the keys work and adds sliders to
 
 You need a Mac with Apple silicon (M1 or later) and macOS 14.4 or later.
 
-1. Download `DellBar-….dmg` from the [latest release](https://github.com/samircumsudzade/DellBar/releases/latest).
-2. Open it and drag **DellBar** onto **Applications**.
-3. Open DellBar from Applications. macOS says it can't verify the app. Click **Done**.
-4. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to DellBar.
-5. Look for the half-filled capsule in the menu bar.
+### 1. Download
 
-Steps 3 and 4 are needed once per version, because the app isn't notarized by Apple (that takes a paid
-developer account). If you'd rather not trust a download, [check where it was built](SECURITY.md#checking-a-download)
-or [build it yourself](#build-it-yourself).
+**[Download DellBar](https://github.com/samircumsudzade/DellBar/releases/download/v1.4.0/DellBar-1.4.0.dmg)**. If your browser asks whether to allow the download, click **Allow**.
+Open the DMG and drag **DellBar** onto **Applications**.
 
-### Permissions
+### 2. Allow
 
-macOS asks for two, both under **System Settings → Privacy & Security**. It asks again after each update.
+1. Open DellBar from Applications. macOS says it can't verify the app. Click **Done**.
+2. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to DellBar.
+3. macOS then asks for two permissions, also found under **Privacy & Security**:
 
 | Permission | What it's for |
 |---|---|
 | **Accessibility** | Using the keyboard's brightness, volume and mute keys |
 | **Screen & System Audio Recording** | Lowering the volume when the monitor can't be reached. DellBar records nothing, though macOS may show its recording indicator |
+
+You do this once per version. The warning appears because the app isn't notarized by Apple, which takes a paid
+developer account. If you'd rather not trust a download, [check where it was built](SECURITY.md#checking-a-download)
+or [build it yourself](#build-it-yourself).
+
+### 3. Use
+
+Click the half-filled capsule in the menu bar, or press your brightness and volume keys.
 
 ### Set up the monitor
 
@@ -57,7 +64,7 @@ macOS asks for two, both under **System Settings → Privacy & Security**. It as
 2. Click **ⓘ** in DellBar. If it says the monitor isn't answering, set the monitor's own brightness and volume
    to 100 once with its buttons. After that the sliders do the rest.
 
-## Use
+## Tips
 
 - Click the menu bar icon for the sliders. **⋯** has *Open at Login* and *Quit*.
 - Hold **Shift-Option** with a brightness or volume key for small steps.

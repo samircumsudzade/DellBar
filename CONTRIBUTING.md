@@ -27,5 +27,5 @@ dependencies, and it should stay that way.
 
 ## Releasing
 
-Update `VERSION` and `CHANGELOG.md` on `main`, then create a release on GitHub with a matching
+Update `VERSION`, `CHANGELOG.md` and the two download links in `README.md` on `main`, then create a release on GitHub with a matching
 new tag, such as `v1.4.0`, or push that tag. GitHub builds the DMG and adds it to the release.
