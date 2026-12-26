@@ -36,7 +36,7 @@ cat > "$app/Contents/Info.plist" <<PLIST
 </dict></plist>
 PLIST
 
-echo "Building DellBar $version…"
+echo "Building DellBar ${version}…"
 xcrun swiftc -O -swift-version 5 -target arm64-apple-macos14.4 Sources/*.swift -o "$app/Contents/MacOS/DellBar"
 
 # Real Liquid Glass, drawn live by macOS 26 and later, has to be prepared by Xcode 26.
