@@ -24,6 +24,8 @@ Can't change the brightness or volume of an external Dell monitor from your Mac?
 Dell S2725HSM into a MacBook, and the brightness and volume keys do nothing for it. You are left with the
 buttons on the monitor. DellBar is a free menu bar app that makes the keys work and adds sliders.
 
+- **Made for Dell monitors.** Tested on the Dell S2725HSM. It should work with other Dell monitors, and probably
+  with other brands too. [More about monitors](#which-monitors)
 - **Your keyboard keys work.** Volume and mute control the monitor while sound plays through it. Brightness
   controls the screen your pointer is on.
 - **Works with converters that block commands.** Many USB-C to HDMI converters do. DellBar then adjusts the
@@ -88,8 +90,15 @@ Still stuck? [Open an issue](https://github.com/samircumsudzade/DellBar/issues/n
 
 ### Which monitors?
 
-DellBar is made for the **Dell S2725HSM** and so far only tested on that one, through a USB-C to HDMI converter
-that blocks commands. It uses the standard DDC/CI protocol, so other Dell monitors, and other brands, may work too.
+| Monitor | What to expect |
+|---|---|
+| **Dell S2725HSM** | Tested, through a USB-C to HDMI converter that blocks commands |
+| **Other Dell monitors** | Should work. DellBar is tuned to how Dell monitors respond |
+| **Other brands** | Probably work if they support DDC/CI, the standard for controlling monitors. Some color mode or input names may be wrong |
+| **Any monitor or converter that blocks commands** | Brightness and volume should still work, adjusted on the Mac |
+
+DellBar controls one monitor at a time and picks a Dell first. Does it work with yours?
+[Tell us which monitor you have](https://github.com/samircumsudzade/DellBar/issues/new), so others know.
 
 When DellBar adjusts things on the Mac, it darkens the picture rather than the backlight, so it can't go
 brighter than the monitor's own setting.
