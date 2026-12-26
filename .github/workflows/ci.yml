@@ -3,7 +3,9 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore: &docs ["**.md", "docs/**"]   # text and pictures don't need a Mac to build them
   pull_request:
+    paths-ignore: *docs
 
 permissions:
   contents: read
