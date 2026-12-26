@@ -44,16 +44,26 @@ Open the DMG and drag **DellBar** onto **Applications**.
 
 ### 2. Allow
 
-1. Open DellBar from Applications. macOS says it can't verify the app. Click **Done**.
-2. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to DellBar.
-3. macOS then asks for two permissions, also found under **Privacy & Security**:
+The first time you open DellBar, macOS shows this warning. That's expected: it appears for every downloaded app
+that Apple hasn't checked.
+
+<img src="docs/first-launch.png" width="257" alt="macOS warning: DellBar Not Opened, with the buttons Move to Trash and Done">
+
+> [!IMPORTANT]
+> Click **Done**. Don't click the blue **Move to Trash** button, which deletes the app.
+
+1. Open DellBar from Applications and click **Done** on the warning.
+2. Open **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Next to the message about DellBar, click **Open Anyway** and confirm with your password or Touch ID.
+   If another warning appears, click **Open Anyway** again.
+4. macOS then asks for two permissions, also found under **Privacy & Security**. Allow both:
 
 | Permission | What it's for |
 |---|---|
 | **Accessibility** | Using the keyboard's brightness, volume and mute keys |
 | **Screen & System Audio Recording** | Lowering the volume when the monitor can't be reached. DellBar records nothing, though macOS may show its recording indicator |
 
-You do this once per version. The warning appears because the app isn't notarized by Apple, which takes a paid
+You do this once per version. DellBar isn't notarized by Apple because that takes a paid
 developer account. If you'd rather not trust a download, [check where it was built](SECURITY.md#checking-a-download)
 or [build it yourself](#build-it-yourself).
 
@@ -76,6 +86,8 @@ Click the half-filled capsule in the menu bar, or press your brightness and volu
 
 | Problem | Try |
 |---|---|
+| There is no **Open Anyway** button | Open DellBar again, click **Done**, and go straight back to **Privacy & Security**. The button disappears after about an hour |
+| You clicked **Move to Trash** | Drag DellBar from the DMG onto Applications again |
 | No sound through the monitor | Allow **Screen & System Audio Recording**, or switch off *Control Volume on the Mac* in the **⋯** menu |
 | Keyboard keys do nothing | Allow **Accessibility**. After an update, remove DellBar from that list and add it again |
 | Only brightness and volume appear | Your converter probably blocks commands. One whose maker states DDC/CI support gives you the rest |
