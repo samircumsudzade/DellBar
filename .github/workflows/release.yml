@@ -1,4 +1,4 @@
-# Push a tag such as v1.4.0 to build the DMG on GitHub's Mac and publish it.
+# Push a tag such as v1.4.0, or create a release with a new tag on the website, to build the DMG on GitHub's Mac and publish it.
 name: Release
 
 on:
@@ -55,5 +55,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dmg/* --verify-tag --title "DellBar ${GITHUB_REF_NAME#v}" --generate-notes \
-            --notes "Download the DMG below. The first launch takes one extra step: see [Install]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY#install)."
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then   # made on the website, which also made the tag
+            gh release upload "$GITHUB_REF_NAME" dmg/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dmg/* --verify-tag --title "DellBar ${GITHUB_REF_NAME#v}" --generate-notes \
+              --notes "Download the DMG below. The first launch takes one extra step: see [Install]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY#install)."
+          fi
