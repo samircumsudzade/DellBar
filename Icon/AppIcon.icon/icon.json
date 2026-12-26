@@ -1,0 +1,65 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "display-p3:0.20500,0.21200,0.24500,1.00000",
+      "display-p3:0.05000,0.05400,0.07000,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "name": "level",
+      "layers": [
+        {
+          "fill": {
+            "solid": "extended-gray:1.00000,1.00000"
+          },
+          "glass": true,
+          "image-name": "level.svg",
+          "name": "level"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "tube",
+      "layers": [
+        {
+          "fill": {
+            "solid": "extended-gray:1.00000,0.30000"
+          },
+          "glass": true,
+          "image-name": "tube.svg",
+          "name": "tube"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.6
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

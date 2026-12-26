@@ -1,0 +1,30 @@
+name: Something doesn't work
+description: Report a problem with DellBar
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Mac, macOS version, monitor
+      placeholder: MacBook Air M4, macOS 26.2, Dell S2725HSM
+    validations:
+      required: true
+  - type: input
+    id: cable
+    attributes:
+      label: How is the monitor connected?
+      placeholder: USB-C to HDMI converter, brand and model
+    validations:
+      required: true
+  - type: textarea
+    id: diagnose
+    attributes:
+      label: Output of the check
+      description: "In Terminal, run: /Applications/DellBar.app/Contents/MacOS/DellBar diagnose"
+      render: text
